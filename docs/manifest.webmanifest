@@ -1,7 +1,7 @@
 {
-  "name": "コミケ簡易レジ (C108)",
-  "short_name": "C108レジ",
-  "description": "コミックマーケット C108 のブース会計用 簡易レジ（POS）。オフライン動作・CSV出力対応。",
+  "name": "コミケ簡易レジ (C109)",
+  "short_name": "C109レジ",
+  "description": "コミックマーケット C109 のブース会計用 簡易レジ（POS）。オフライン動作・CSV出力対応。",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

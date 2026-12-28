@@ -1,6 +1,6 @@
-# コミケ簡易レジ (register_c108)
+# コミケ簡易レジ (register_c109)
 
-コミックマーケット **C108** のブース会計を、スマホ・タブレットで完結できる簡易レジ（POS）です。
+コミックマーケット **C109** のブース会計を、スマホ・タブレットで完結できる簡易レジ（POS）です。
 サーバ不要・ビルド不要の**完全クライアントサイド**な静的サイトで、データはブラウザの `localStorage` に保存します。GitHub Pages でそのまま公開できます。
 
 ## 特長
@@ -47,14 +47,14 @@ window.PRODUCTS = [
 
 > 初期状態では色付きのプレースホルダSVG（`docs/images/p01.svg` 〜 `p08.svg`）を同梱しています。差し替え前提のサンプルです。
 
-> **オフライン用キャッシュについて**: 画像やコードを差し替えたら、`docs/sw.js` 冒頭の `CACHE_NAME`（`register_c108_CACHE_v1`）のバージョン番号を上げてください。端末側の古いキャッシュが破棄され、新しいアセットが読み込まれます。
+> **オフライン用キャッシュについて**: 画像やコードを差し替えたら、`docs/sw.js` 冒頭の `CACHE_NAME`（`register_c109_CACHE_v1`）のバージョン番号を上げてください。端末側の古いキャッシュが破棄され、新しいアセットが読み込まれます。
 
 ## GitHub Pages で公開する
 
 1. このリポジトリの **Settings → Pages** を開く。
 2. **Build and deployment → Source** を **Deploy from a branch** に設定。
 3. **Branch** を **`main`** / フォルダを **`/docs`** に設定して **Save**。
-4. 数十秒〜数分後、`https://<ユーザー名>.github.io/register_c108/` で公開されます。
+4. 数十秒〜数分後、`https://<ユーザー名>.github.io/register_c109/` で公開されます。
 
 ## ローカルで動作確認する
 
@@ -84,7 +84,7 @@ python3 -m http.server 8000
 | `received` | お預かり金額 |
 | `change` | おつり |
 
-ファイル名: `register_c108_sales_YYYYMMDD_HHMMSS.csv`
+ファイル名: `register_c109_sales_YYYYMMDD_HHMMSS.csv`
 
 ## データについての注意
 
@@ -97,7 +97,7 @@ python3 -m http.server 8000
 ## ファイル構成
 
 ```
-register_c108/
+register_c109/
 ├── README.md
 └── docs/
     ├── index.html          # 画面（レジ / 履歴タブ、各モーダル）

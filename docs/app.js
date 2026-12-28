@@ -1,13 +1,13 @@
 // ============================================================
-//  コミケ簡易レジ (register_c108) - アプリロジック
+//  コミケ簡易レジ (register_c109) - アプリロジック
 //  完全クライアントサイド / データは localStorage
 // ============================================================
 (function () {
   "use strict";
 
   // ---- 定数 ----
-  var LS_SALES = "register_c108_sales";
-  var LS_CASHIER = "register_c108_cashier";
+  var LS_SALES = "register_c109_sales";
+  var LS_CASHIER = "register_c109_cashier";
   var CASHIERS = ["A", "B", "C"];
   var PRODUCTS = window.PRODUCTS || [];
 
@@ -432,7 +432,7 @@
     var url = URL.createObjectURL(blob);
     var a = document.createElement("a");
     a.href = url;
-    a.download = "register_c108_sales_" + fileStamp(new Date()) + ".csv";
+    a.download = "register_c109_sales_" + fileStamp(new Date()) + ".csv";
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
